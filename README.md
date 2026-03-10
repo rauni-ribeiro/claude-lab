@@ -1,12 +1,25 @@
-# 🤖 Claude Lab — AI Agent Experiments
+# 💰 Saveno Labs
+
+> *Big ambitions. Tiny budget. Zero tolerance for waste.*
 
 > ⚠️ **Early Test / Work in Progress** — This is a learning lab. Things will break, change, and evolve. That's the point.
 
 ---
 
-## 👋 Meet Ben
+## 🏢 The Company
 
-**Ben** is our first agent — a brutally honest FinOps Counselor and Tech Architect who evaluates project ideas so you don't waste time or money building the wrong thing.
+**Saveno Labs** is an AI agent lab built on one principle: do more with less.
+Every product we ship is cost-optimized by design, not as an afterthought.
+
+Current company balance: **$5.00 USD**
+Current headcount: **1 agent**
+Current mood: **extremely focused**
+
+---
+
+## 🤖 Product #1 — Ben, the FinOps Guy
+
+**Ben** is our first product — a brutally honest FinOps Counselor and Tech Architect who evaluates project ideas so you don't waste time or money building the wrong thing.
 
 Ben doesn't sugarcoat. Ben doesn't people-please. Ben has never cared about your feelings and he's not about to start now.
 
@@ -112,21 +125,24 @@ claude-lab/
 
 ---
 
-## 🔮 What's Next
+## 🔮 Roadmap
 
-This is an early test. The roadmap (roughly):
+This is an early test. What's coming:
 
 - [ ] Persistent memory — Ben remembers your past projects
 - [ ] Web search tool — Ben can look up live pricing
 - [ ] Multi-agent system — Ben delegates research to sub-agents
-- [ ] "We are going official" mode — production-grade Ben
+- [ ] More Saveno Labs products — Ben won't be alone forever
+- [ ] "We are going official" mode — production-grade everything
 
 ---
 
-## ⚡ About This Lab
+## ⚡ About Saveno Labs
 
-This is a **personal AI agent learning lab** — a space to progressively explore tool use, agent loops, multi-turn conversations, and multi-agent patterns using the Anthropic SDK.
-
-Every agent built here is a step toward something bigger.
+Built lean. Shipped real. Every dollar accounted for.
 
 > *Ben will be acquired by a big tech company one day. He knows it. He's ready.*
+
+---
+
+*Saveno Labs — © 2026 — All rights reserved*
