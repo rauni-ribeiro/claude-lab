@@ -1,14 +1,15 @@
+#  _Saveno Labs - AI Agents & Automation_ 🧪
+
+
+
+> ***"Big ambitions. Tiny budget. Zero tolerance for waste."***
+
+<img width="700" height="700" alt="fa43cb70-a27d-4062-9cc7-1d7c3d1f15c4" src="https://github.com/user-attachments/assets/04f67657-00c6-4970-9195-49fd2373af82" />
 
 
 
 
-# 🧪 Saveno Labs
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/a0b0d825-c2d3-4bc8-a792-13e63b38f1fb" />
-
-> *Big ambitions. Tiny budget. Zero tolerance for waste.*
-
-> ⚠️ **Early Test / Work in Progress** — This is a learning lab. Things will break, change, and evolve. That's the point.
 
 ---
 
@@ -21,15 +22,18 @@ Current company balance: **$5.00 USD**
 Current headcount: **1 agent**
 Current mood: **extremely focused**
 
+> ⚠️ **Early Test / Work in Progress** — This is a learning lab. Things will break, change, and evolve. That's the point.
 ---
 
 ## 👷🏻🛠️ Product #1 — Ben, the FinOps Guy
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/a0b0d825-c2d3-4bc8-a792-13e63b38f1fb" />
 
 **Ben** is our first product — a brutally honest FinOps Counselor and Tech Architect who evaluates project ideas so you don't waste time or money building the wrong thing.
 
 Ben doesn't sugarcoat. Ben doesn't people-please. Ben has never cared about your feelings and he's not about to start now.
 
-> *"I'd rather give you bad news in second one than watch you burn $3 on a bad idea."*
+> *"**I'd rather give you bad news in second one than watch you burn $3 on a bad idea.**"*
 > — Ben, probably
 
 ---
