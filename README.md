@@ -1,4 +1,10 @@
-# 💰 Saveno Labs
+
+
+
+
+# 🧪 Saveno Labs
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/a0b0d825-c2d3-4bc8-a792-13e63b38f1fb" />
 
 > *Big ambitions. Tiny budget. Zero tolerance for waste.*
 
@@ -17,7 +23,7 @@ Current mood: **extremely focused**
 
 ---
 
-## 🤖 Product #1 — Ben, the FinOps Guy
+## 👷🏻🛠️ Product #1 — Ben, the FinOps Guy
 
 **Ben** is our first product — a brutally honest FinOps Counselor and Tech Architect who evaluates project ideas so you don't waste time or money building the wrong thing.
 
@@ -60,7 +66,7 @@ Ben runs on a **$5.00 company balance**. He is acutely aware of this.
 
 ---
 
-## 📊 Output Files
+## 📊📈 Output Files
 
 After every evaluation, Ben auto-generates two files in `outputs/`:
 
@@ -71,7 +77,7 @@ After every evaluation, Ben auto-generates two files in `outputs/`:
 
 ---
 
-## 🚀 Running Ben
+## 🚀⚙️ Running Ben
 
 ```bash
 # 1. Clone the repo
