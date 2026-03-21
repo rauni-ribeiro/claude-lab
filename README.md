@@ -139,7 +139,8 @@ claude-lab/
 
 This is an early test. What's coming:
 
-- [ ] Persistent memory — Ben remembers your past projects
+- [x] Persistent memory — Ben remembers your past projects
+- [ ] Web app interface (Websocket + FastAPI)
 - [ ] Web search tool — Ben can look up live pricing
 - [ ] Multi-agent system — Ben delegates research to sub-agents
 - [ ] More Saveno Labs products — Ben won't be alone forever
