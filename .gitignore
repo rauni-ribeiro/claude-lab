@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 outputs/
 qdrant_storage/
+.claude/
