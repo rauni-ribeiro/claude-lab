@@ -1,16 +1,23 @@
 services:
-  ben-agent:
+  ben-cli-app:
     build: .
     env_file: .env
     stdin_open: true
     tty: true
-    ports:
-      - "8000:8000"
+    command: ["python", "main.py"]
     depends_on:
       - qdrant
     volumes:
       - ./outputs:/app/outputs
-    
+
+  ben-web-app:
+    build: .
+    env_file: .env
+    ports:
+      - "8000:8000"
+    command: ["python", "main_api.py"]
+    depends_on:
+      - qdrant
 
   qdrant:
     image: qdrant/qdrant:v1-unprivileged

@@ -398,6 +398,24 @@ TOOLS = [
 
 
 # ── Tool executor ──────────────────────────────────────────────────────────────
+
+def get_ben_response(message: str) -> str:
+    init_collection()
+    api_client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
+    tracker = CostTracker()
+    messages = []
+
+    response = api_client.messages.create(
+        model=MODEL,
+        system=SYSTEM,
+        messages=[{"role": "user", "content": message}],
+        tools=TOOLS,
+        max_tokens=2048,
+    )
+    return response.content[0].text
+
+
+
 def execute_tool(name: str, inputs: dict) -> str:
     """Run a tool locally and return a result string for Claude."""
     try:
@@ -557,6 +575,8 @@ def _authenticate():
 
 
 # ── Agent loop ─────────────────────────────────────────────────────────────────
+
+
 def run_ben():
     init_collection()
     api_client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
