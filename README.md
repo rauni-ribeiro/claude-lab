@@ -1,4 +1,4 @@
-# Econube — The Cloud Cost Agency 🎩
+# Econube — The AI Cloud Cost Agency 🎩
 
 
 
