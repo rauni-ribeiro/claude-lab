@@ -1,4 +1,4 @@
-#  _Saveno Labs - AI Agents & Automation_ 🧪
+# Econube — The Cloud Cost Agency
 
 
 
@@ -15,7 +15,7 @@
 
 ## 🏢 The Company
 
-**Saveno Labs** is an AI agent lab built on one principle: do more with less.
+**Econube** is an AI agent lab built on one principle: do more with less.
 Every product we ship is cost-optimized by design, not as an afterthought.
 
 Current company balance: **$5.00 USD**
@@ -85,8 +85,8 @@ After every evaluation, Ben auto-generates two files in `outputs/`:
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/rauni-ribeiro/claude-lab.git
-cd claude-lab
+git clone https://github.com/rauni-ribeiro/econube.git
+cd econube
 
 # 2. Create and activate virtual environment
 python -m venv venv
@@ -111,7 +111,7 @@ python main.py
 ## 🗂️ Project Structure
 
 ```
-claude-lab/
+econube/
 ├── agents/
 │   └── ben.py          ← Ben's brain, personality, and agent loop
 ├── tools/
@@ -143,12 +143,12 @@ This is an early test. What's coming:
 - [ ] Web app interface (Websocket + FastAPI)
 - [ ] Web search tool — Ben can look up live pricing
 - [ ] Multi-agent system — Ben delegates research to sub-agents
-- [ ] More Saveno Labs products — Ben won't be alone forever
+- [ ] More Econube agents — Ben won't be alone forever
 - [ ] "We are going official" mode — production-grade everything
 
 ---
 
-## ⚡ About Saveno Labs
+## ⚡ About Econube
 
 Built lean. Shipped real. Every dollar accounted for.
 
@@ -156,4 +156,4 @@ Built lean. Shipped real. Every dollar accounted for.
 
 ---
 
-*Saveno Labs — © 2026 — All rights reserved*
+*Econube — The Cloud Cost Agency — © 2026 — All rights reserved*
