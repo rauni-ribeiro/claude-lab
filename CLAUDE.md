@@ -44,6 +44,10 @@ Copy `.env.example` to `.env` and set:
 ANTHROPIC_API_KEY=sk-...
 ```
 
+## Working Directory
+
+Always `cd D:\AIlab` at the start of every session before running any commands.
+
 ## Rules
 
 - Always load API keys from `.env`, never hardcode them

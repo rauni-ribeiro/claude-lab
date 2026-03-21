@@ -1,0 +1,18 @@
+services:
+  ben-agent:
+    build: .
+    env_file: .env
+    stdin_open: true
+    tty: true
+    depends_on:
+      - qdrant
+    volumes:
+      - ./outputs:/app/outputs
+    
+
+  qdrant:
+    image: qdrant/qdrant:v1-unprivileged
+    volumes:
+      - ./qdrant_storage:/qdrant/storage
+    ports:
+      - "6333:6333"
