@@ -1,5 +1,5 @@
 
-# Econube — The AI Cloud Cost Agency 🎩
+# Econube — The AI Cloud Cost Agency 🎩⚜️
 
 
 
@@ -28,7 +28,8 @@ Current mood: **extremely focused**
 
 ## 👷🏻🛠️ Product #1 — Ben, the FinOps Guy
 
-<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/a0b0d825-c2d3-4bc8-a792-13e63b38f1fb" />
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/7a53af91-0d63-4753-8e32-3ad917fa8903" />
+
 
 **Ben** is our first product — a brutally honest FinOps Counselor and Tech Architect who evaluates project ideas so you don't waste time or money building the wrong thing.
 
@@ -36,6 +37,27 @@ Ben doesn't sugarcoat. Ben doesn't people-please. Ben has never cared about your
 
 > *"**I'd rather give you bad news in second one than watch you burn $3 on a bad idea.**"*
 > — Ben, probably
+
+
+
+## 🔜 Product #2 — Ana, the Cloud Engineer *(coming soon)*
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/6ea12b76-bb14-4268-b34c-24d03a854b58" />
+
+> *"I've read every cloud architecture doc ever written, speak four languages, and I'm not online yet. Fine. I'll wait. But when I get here, don't expect me to accept 'it's not possible' as an answer."
+— Ana, from somewhere in the pipeline
+
+**Ana** is Econube's second agent — currently in development, already impatient.
+
+While Ben tells you what NOT to build, Ana will roll up her sleeves and actually build it. She's multilingual, endlessly patient with people (not with bad architecture), a fast learner who treats every obstacle as a research opportunity, and has a strict no-excuses policy when it comes to finding solutions.
+
+She doesn't believe in NO. She believes in "let me study this for five minutes and come back with three options."*
+
+Ana is expected to handle cloud engineering execution, infrastructure provisioning, and probably correct Ben's cost estimates when he's being too pessimistic.
+
+> ⚠️ Ana is not yet available. Ben is aware of this and has mixed feelings about it.
+
+
 
 ---
 
