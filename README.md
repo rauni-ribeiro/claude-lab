@@ -5,7 +5,8 @@
 
 > ***"Big ambitions. Tiny budget. Zero tolerance for waste."***
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2cbfab2a-0689-4f2c-8d03-af73f3cee847" />
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/2cbfab2a-0689-4f2c-8d03-af73f3cee847" />
+
 
 
 
