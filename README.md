@@ -1,11 +1,11 @@
+
 # Econube — The AI Cloud Cost Agency 🎩
 
 
 
 > ***"Big ambitions. Tiny budget. Zero tolerance for waste."***
 
-<img width="700" height="700" alt="fa43cb70-a27d-4062-9cc7-1d7c3d1f15c4" src="https://github.com/user-attachments/assets/04f67657-00c6-4970-9195-49fd2373af82" />
-
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2cbfab2a-0689-4f2c-8d03-af73f3cee847" />
 
 
 
